@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+analysis_results/
+bitplane_results/
+autoscan_results/
+*.bin
+!samples/original_bin/.gitkeep
+!samples/generated_bin/.gitkeep
